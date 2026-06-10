@@ -1,0 +1,7 @@
+:root{--admin-bg:#0f1724;--admin-accent:#0ea5a4}
+.admin-shell{display:flex;min-height:100vh}
+.admin-sidebar{width:220px;background:var(--admin-bg);color:white;padding:1rem;box-shadow:2px 0 6px rgba(0,0,0,0.08)}
+.admin-brand{font-weight:800;margin-bottom:1rem}
+.admin-sidebar nav button{display:block;width:100%;text-align:left;padding:0.5rem;border:none;background:transparent;color:inherit;border-radius:6px;margin-bottom:0.4rem;cursor:pointer}
+.admin-main{flex:1;background:linear-gradient(180deg,#f8fafc,white);padding:1.5rem}
+.card{background:white;padding:1rem;border-radius:8px;box-shadow:var(--shadow,0 1px 3px rgba(2,6,23,0.06))}
